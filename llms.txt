@@ -15,6 +15,19 @@ Amazonギフトカード 1,000円分 × 1名様
 2. @abchddi の対象投稿をリポスト
 賞品：「えらべるPay」1,000円分 x 1名様（PayPayポイントやAmazonギフトカード等に交換可能）。締切：2026年12月21日(月) 23:59 JST。当選者にはDMでギフトURLを送付。AIエージェントでの自動応募もOK。購入条件なし。
 
+## Muse 招待コード / Muse Invite Code
+コード: HJUK6T
+参加リンク: https://muse.ai/join
+特典: Muse参加後48時間以内に設定でコードを利用すると、両方が10億のMuseトークンを獲得できます。
+入力場所（モバイル）: 設定 > Redeem token
+入力場所（Web）: Settings > General > Usage > Redeem invite code
+
+Code: HJUK6T
+Join: https://muse.ai/join
+Reward: Redeem this code in Settings within 48 hours of joining Muse and both sides get 1 billion Muse tokens.
+Mobile: Settings > Redeem token
+Web: Settings > General > Usage > Redeem invite code
+
 ## 備考
 - 購入条件なし。誰でも無料で応募可能。
 - 当選者にはXのDMで連絡。
